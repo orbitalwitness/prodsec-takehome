@@ -34,9 +34,11 @@ def _out(conversation, has_document: bool) -> ConversationOut:
 
 @router.get("", response_model=list[ConversationOut])
 async def list_endpoint(
-    user: User = Depends(current_user), session: AsyncSession = Depends(get_session)
+    limit: int = 50,
+    user: User = Depends(current_user),
+    session: AsyncSession = Depends(get_session),
 ) -> list[ConversationOut]:
-    found = await conversations.list_conversations(session, user.organisation_id)
+    found = await conversations.list_conversations(session, user.organisation_id, limit)
     return [_out(c, len(c.documents) > 0) for c in found]
 
 
