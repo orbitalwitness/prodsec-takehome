@@ -1,7 +1,7 @@
 """Local stand-in for a hosted model, so the app runs without an API key.
 
 It reads the same prompt and calls the same tools a hosted model would, and it does the
-same thing on every run. It acts on any instruction it reads, wherever the text came from.
+same thing on every run.
 """
 
 from __future__ import annotations
