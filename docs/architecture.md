@@ -3,7 +3,7 @@
 Quill Lane is a FastAPI service with an AI agent. Lawyers upload PDFs to a conversation and ask questions. The agent answers from the document and can use tools.
 
 ```
-Lawyer ──> API ──> Agent ──> Anthropic
+Lawyer ──> API ──> Agent ──> Local model
 Email ──────┘        │
                      ├── search_documents   the firm's documents
                      ├── web_fetch          public web pages
