@@ -1,0 +1,565 @@
+{
+  "generated": "2026-11-04",
+  "tools": [
+    "trivy",
+    "gitleaks",
+    "bandit"
+  ],
+  "findings": [
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "CRITICAL",
+      "id": "CVE-2022-24439",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.30",
+      "title": "GitPython: improper user input validation leads into a RCE",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "CRITICAL",
+      "id": "CVE-2023-40267",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.32",
+      "title": "GitPython: Insecure non-multi options in clone and clone_from is not blocked",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "CRITICAL",
+      "id": "CVE-2026-78676",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.59",
+      "title": "gitpython: GitPython before 3.1.59 Remote Code Execution via Config Injection",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2023-40590",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.33",
+      "title": "gitpython: improper executable lookup on windows",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2024-22190",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.41",
+      "title": "Untrusted search path under some conditions on Windows allows arbitrary code execution",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-114145",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.2.1",
+      "title": "GitPython: GitPython: arbitrary code execution via improper submodule path validation",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-42284",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.47",
+      "title": "GitPython: GitPython: Arbitrary code execution via improper validation of clone options",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-44243",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.48",
+      "title": "GitPython: GitPython: Arbitrary file write via crafted reference paths",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-44244",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.49",
+      "title": "GitPython: GitPython: Arbitrary code execution via injected newlines in Git configuration",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-67322",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.52",
+      "title": "gitpython: GitPython: Environment variable exfiltration via attacker-controlled clone URL",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-67323",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.51",
+      "title": "gitpython: GitPython: Arbitrary code execution via command injection due to unguarded Git options",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-67325",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.51",
+      "title": "gitpython: GitPython: Command Injection via Git option prefix abbreviation",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-69097",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.53",
+      "title": "gitpython: GitPython: Remote Code Execution via Config Injection in Submodule Names",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-76218",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.58",
+      "title": "gitpython: GitPython: Remote Code Execution via malicious Git hooks",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-76219",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.58",
+      "title": "gitpython: GitPython: Arbitrary File Overwrite via `git read-tree` option injection",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-76220",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.58",
+      "title": "gitpython: GitPython: Arbitrary command execution via crafted kwargs",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-76222",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.58",
+      "title": "gitpython: GitPython: Arbitrary file creation via path traversal in .gitmodules submodule names",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-78675",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.59",
+      "title": "GitPython: GitPython: Local file content disclosure via malicious .gitmodules",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-78677",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.59",
+      "title": "GitPython: GitPython: Arbitrary Code Execution via Path Traversal",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-87817",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.60",
+      "title": "GitPython: GitPython: Remote Code Execution via Git directory impersonation",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "CVE-2026-87819",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.60",
+      "title": "GitPython: GitPython: Denial of Service via crafted commit author field",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-23mf-xhv8-69c2",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.2.0",
+      "title": "GitPython: arbitrary file read via attacker-controlled branch name in `Head.checkout()` (incomplete fix of CVE-2026-78679)",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-3f7w-8rr8-f37f",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.57",
+      "title": "GitPython: Unguarded git option forwarding in IndexFile.checkout() and TagReference.create() enables arbitrary file overwrite and arbitrary file read",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-6p8h-3wgx-97gf",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.54",
+      "title": "GitPython: Incomplete unsafe_git_clone_options denylist omits --template enabling arbitrary command execution via clone hooks",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-94p4-4cq8-9g67",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.55",
+      "title": "GitPython: Environment-variable exfiltration via Repo.create_remote() / Remote.add() URL (incomplete fix of GHSA-rwj8-pgh3-r573)",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-fjr4-x663-mwxc",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.54",
+      "title": "GitPython: Arbitrary file overwrite via git diff --output argument injection in Diffable.diff (key- and value-controlled)",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-jm78-9fvv-mhgr",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.58",
+      "title": "GitPython: git-config OPTION-name injection via =/#/whitespace bypasses name validator, enabling forged core.sshCommand/hooksPath (RCE)",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-m64x-33q8-m5h7",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.2.0",
+      "title": "GitPython parse_actor_and_date() is vulnerable to quadratic backtracking on malformed identity lines",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-mv93-w799-cj2w",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.50",
+      "title": "GitPython: Newline injection in config_writer() section parameter bypasses CVE-2026-42215 patch, enabling RCE via core.hooksPath",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-r9mr-m37c-5fr3",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.54",
+      "title": "GitPython: Unsafe git option guard bypass via single-character kwarg value token smuggling enables arbitrary command execution",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "HIGH",
+      "id": "GHSA-w8jc-g24h-crhw",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.2.0",
+      "title": "GitPython command wrappers omit unsafe protocol and option checks",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "config",
+      "severity": "HIGH",
+      "id": "DS-0002",
+      "title": "Image user should not be 'root'",
+      "target": "backend/Dockerfile"
+    },
+    {
+      "tool": "gitleaks",
+      "type": "secret",
+      "severity": "HIGH",
+      "id": "generic-api-key",
+      "title": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+      "target": "backend/tests/fixtures/mail_provider_event.json",
+      "line": 3
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "CVE-2023-41040",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.37",
+      "title": "GitPython: Blind local file inclusion",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "CVE-2026-76217",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.58",
+      "title": "gitpython: GitPython: Arbitrary File Read via Crafted Parameters",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "CVE-2026-78678",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.59",
+      "title": "gitpython: GitPython: Arbitrary file read via Repo.blame()",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "CVE-2026-78679",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.59",
+      "title": "GitPython: GitPython: Arbitrary file read via TagReference.create()",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "GHSA-539m-9xh6-q6rr",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.57",
+      "title": "GitPython: Incomplete unsafe_git_archive_options denylist omits --add-file / --add-virtual-file, enabling arbitrary file read via Repo.archive()",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "GHSA-59cr-6r3x-644w",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.62",
+      "title": "GitPython submodule update path traversal can write outside the repository",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "GHSA-fx3j-rwgx-fr94",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.2.0",
+      "title": "GitPython: separate_git_dir leaks env vars via crafted .gitmodules submodule name",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "GHSA-gq48-pqfc-9p58",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.2.0",
+      "title": "GitPython: Submodule.move() follows an attacker-committed intermediate symlink outside the worktree",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "trivy",
+      "type": "dependency",
+      "severity": "MEDIUM",
+      "id": "GHSA-p538-c434-8v24",
+      "package": "gitpython",
+      "installed": "3.1.29",
+      "fixed": "3.1.56",
+      "title": "GitPython: Arbitrary file truncation via git rev-list --output argument injection in unguarded Commit.count",
+      "target": "uv.lock"
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "MEDIUM",
+      "id": "B104",
+      "title": "Possible binding to all interfaces.",
+      "target": "local-services/canary.py",
+      "line": 31
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "MEDIUM",
+      "id": "B108",
+      "title": "Probable insecure usage of temp file/directory.",
+      "target": "local-services/sandbox.py",
+      "line": 19
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "MEDIUM",
+      "id": "B104",
+      "title": "Possible binding to all interfaces.",
+      "target": "local-services/sandbox.py",
+      "line": 32
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "MEDIUM",
+      "id": "B310",
+      "title": "Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.",
+      "target": "scripts/send_test_email.py",
+      "line": 31
+    },
+    {
+      "tool": "trivy",
+      "type": "config",
+      "severity": "LOW",
+      "id": "DS-0026",
+      "title": "No HEALTHCHECK defined",
+      "target": "backend/Dockerfile"
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "LOW",
+      "id": "B101",
+      "title": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "target": "backend/src/quilllane/services/email.py",
+      "line": 74
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "LOW",
+      "id": "B404",
+      "title": "Consider possible security implications associated with the subprocess module.",
+      "target": "backend/src/quilllane/services/reports.py",
+      "line": 5
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "LOW",
+      "id": "B607",
+      "title": "Starting a process with a partial executable path",
+      "target": "backend/src/quilllane/services/reports.py",
+      "line": 61
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "LOW",
+      "id": "B603",
+      "title": "subprocess call - check for execution of untrusted input.",
+      "target": "backend/src/quilllane/services/reports.py",
+      "line": 61
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "LOW",
+      "id": "B404",
+      "title": "Consider possible security implications associated with the subprocess module.",
+      "target": "local-services/sandbox.py",
+      "line": 4
+    },
+    {
+      "tool": "bandit",
+      "type": "code",
+      "severity": "LOW",
+      "id": "B603",
+      "title": "subprocess call - check for execution of untrusted input.",
+      "target": "local-services/sandbox.py",
+      "line": 14
+    }
+  ]
+}

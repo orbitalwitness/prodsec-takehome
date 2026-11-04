@@ -1,0 +1,10 @@
+{
+  "provider": "postbox",
+  "api_key": "ql_live_7Hq2mZxR9vKc4TnB8sLdW3pYfE6aGuJ1",
+  "event": {
+    "sender": "amira@alderfinch.example",
+    "recipient": "assistant@mail.quilllane.example",
+    "subject": "Lot 7",
+    "body": "Please summarise the title report."
+  }
+}
