@@ -1,14 +1,10 @@
 from __future__ import annotations
 
-import os
-
 from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
     database_url: str = "postgresql+asyncpg://quilllane:quilllane@db:5432/quilllane"
-    anthropic_api_key: str = ""
-    agent_model: str = "anthropic:claude-haiku-5-5"
     upload_dir: str = "uploads"
     max_upload_size: int = 25 * 1024 * 1024
     session_hours: int = 12
@@ -20,6 +16,3 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
-
-if settings.anthropic_api_key:
-    os.environ.setdefault("ANTHROPIC_API_KEY", settings.anthropic_api_key)
