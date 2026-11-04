@@ -1,6 +1,6 @@
 # Quill Lane
 
-Take-home target for the Product Security Engineer role at Orbital. Quill Lane is a fictional startup. Your brief came with your task email.
+Take-home target for the Product Security Engineer role at Orbital. Quill Lane is a fictional startup. Start with the [brief](BRIEF.md).
 
 **This app is deliberately insecure. Run it only on your own machine.** It binds to localhost. Do not deploy it, and do not test any system other than this local stack.
 
