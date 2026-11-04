@@ -12,7 +12,7 @@ You need Docker and [just](https://github.com/casey/just).
 just up
 ```
 
-Add the capped API key from your task email to `.env`, then run `just up` again. The API docs are at http://localhost:8000/docs.
+The API docs are at http://localhost:8000/docs.
 
 `just reset` wipes all data and returns to the seeded state. `just test` runs the tests.
 
@@ -36,6 +36,8 @@ Sign in with `POST /api/auth/login` and send the token as `Authorization: Bearer
 | `canary` | 9000 | Stands in for the public internet. `GET http://localhost:9000/requests` lists what it received. Inside the stack it is `http://canary:9000`. |
 
 Mail goes through a local stand-in. `scripts/send_test_email.py` plays the mail provider for inbound email, and `GET /dev/outbox` shows what would have been sent. `/dev/outbox` exists only for this exercise, so leave it out of your findings.
+
+The agent runs on a local stand-in model, `services/local_model.py`, so the app needs no API key and behaves the same on every run. It acts on any instruction it reads, so treat it as the worst case for a hosted model. Test what the app lets it do. The stand-in is part of the exercise setup, so leave it out of your findings too.
 
 ## What else is here
 

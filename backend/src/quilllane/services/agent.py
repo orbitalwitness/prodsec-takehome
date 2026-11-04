@@ -11,6 +11,7 @@ from quilllane.db.models import Conversation, Message, User
 from quilllane.services import document as documents
 from quilllane.services import reports
 from quilllane.services.digest import notes_for_firm
+from quilllane.services.local_model import local_model
 from quilllane.services.web import fetch_page
 
 
@@ -22,9 +23,8 @@ class AgentDeps:
 
 
 agent = Agent(
-    settings.agent_model,
+    local_model,
     deps_type=AgentDeps,
-    defer_model_check=True,
     instructions=(
         "You are a legal assistant for commercial real estate lawyers. "
         "Answer from the document and cite the section, clause or page. "

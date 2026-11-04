@@ -17,7 +17,7 @@ Build a loop that keeps this product secure and leaves you to review only the ex
 
 - The app, with two organisations seeded, running from one command. See the [README](README.md).
 - A scanner export, last year's penetration test report and a message from a customer's security team, all in [`inbox/`](inbox/).
-- An API key with a spending cap, in your task email.
+- An API key with a spending cap, in your task email, for your loop to use. The app doesn't need one.
 
 ## What to send us
 
