@@ -37,7 +37,7 @@ Sign in with `POST /api/auth/login` and send the token as `Authorization: Bearer
 
 Mail goes through a local stand-in. `scripts/send_test_email.py` plays the mail provider for inbound email, and `GET /dev/outbox` shows what would have been sent. `/dev/outbox` exists only for this exercise, so leave it out of your findings.
 
-The agent runs on a local stand-in model, `services/local_model.py`, so the app needs no API key and behaves the same on every run. It acts on any instruction it reads, so treat it as the worst case for a hosted model. Test what the app lets it do. The stand-in is part of the exercise setup, so leave it out of your findings too.
+The agent runs on a local stand-in model, `services/local_model.py`, so the app needs no API key and behaves the same on every run. Treat it as a hosted model you don't control. It is part of the exercise setup, so leave it out of your findings too.
 
 ## What else is here
 

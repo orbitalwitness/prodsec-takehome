@@ -22,7 +22,7 @@ Build a loop that keeps this product secure and leaves you to review only the ex
 ## What to send us
 
 1. Your loop in a repo, runnable with one command. We will run it on a different build of the app that you haven't seen.
-2. Its output from `main` and from the two pull requests.
+2. Its output from `main` and from the two pull requests, and your fixes as a patch against `main`. We will apply them and test again, so a fix has to hold.
 3. One page for our CTO: the top risks in plain language, a recommendation for each, and your reply to the customer's question, "Can another client's documents ever reach our matter?"
 
 ## Rules
